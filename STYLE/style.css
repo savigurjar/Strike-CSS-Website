@@ -299,8 +299,15 @@ li:hover::after {
 }
 
 .hero-btn:hover {
-  transform: scale(1.07);
-  background: radial-gradient(circle at top left, #020024 0%, #090979 100%);
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #06221f, 0 0 40px #0a1e20;
+  background: conic-gradient(
+    from 0deg,
+    rgba(2, 22, 15, 0.705),
+    rgba(0, 255, 255, 0.05),
+    transparent,
+    rgba(0, 255, 200, 0.1)
+  );
 }
 
 
@@ -814,22 +821,13 @@ li:hover::after {
   color: white;
   margin-bottom: 30px;
   transition: transform 0.3s, box-shadow 0.3s;
-   box-shadow: 0 0 20px #06221f, 0 0 40px #0a1e20 0.3s;
-  background: conic-gradient(from 0deg,
-      rgba(2, 22, 15, 0.705),
-      rgba(0, 255, 255, 0.05),
-      transparent,
-      rgba(0, 255, 200, 0.1));
+    text-shadow: 0 0 15px rgba(0, 255, 200, 0.5);
+  z-index: 1;
       
 }
 .join h2:hover{
-  transform: scale(1.02);
-  box-shadow: 0 0 20px #06221f, 0 0 40px #0a1e20;
-   background: conic-gradient(from 0deg,
-      rgba(2, 22, 15, 0.705),
-      rgba(0, 255, 255, 0.05),
-      transparent,
-      rgba(0, 255, 200, 0.1));
+  transform: scale(1.03);
+ 
 }
 
 .join button {
@@ -868,20 +866,13 @@ li:hover::after {
   transition: all 0.5s ease;
   position: relative;
   display: inline-block;
-  text-shadow: 0 0 15px rgba(6, 34, 31, 0.952);
+   text-shadow: 0 0 15px rgba(0, 255, 200, 0.5);
+  z-index: 1;
 }
 
 /* Hover Effect */
 .mentor h3:hover {
-  box-shadow: 0 0 20px #06221f, 0 0 40px #0a1e20;
-   background: conic-gradient(from 0deg,
-      rgba(2, 22, 15, 0.705),
-      rgba(0, 255, 255, 0.05),
-      transparent,
-      rgba(0, 255, 200, 0.1));
-      border: none;
-      border-radius: 20px;
-      padding: 10px;
+  
   transform: scale(1.02);
 }
 
@@ -941,7 +932,12 @@ li:hover::after {
 footer {
   text-align: center;
   padding: 25px;
-  background-color: #101010;
+  /* background-color: #101010; */
+    background: conic-gradient(from 0deg,
+      rgba(0, 255, 200, 0.15),
+      rgba(0, 255, 255, 0.05),
+      transparent,
+      rgba(0, 255, 200, 0.1));
   font-size: 0.9rem;
   color: #777;
   border-top: 2px solid #1f1f1f;
@@ -960,17 +956,52 @@ footer {
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 40px;
   margin-bottom: 40px;
+ 
 }
 
 .footer-section h3, .footer-section h4 {
-  color: #00ffe7;
+  font-size: 20px;
+  color: white;
+    text-shadow: 0 0 15px rgba(0, 255, 200, 0.5);
+    z-index: 1;
   margin-bottom: 15px;
 }
 
 .footer-section p {
-  font-size: 0.95rem;
-  line-height: 1.6;
-  color: #aaa;
+    font-size: 1.1rem;
+    color: #ccc;
+    
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    z-index: 2;
+    opacity: 0.9;
+    text-shadow: 0 0 5px rgba(0, 255, 230, 0.3);
+    animation: fadeInText 3s ease-in-out, sway 3s ease-in-out infinite;
+}
+
+@keyframes sway {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(10px);
+    }
+}
+
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 0.9;
+        transform: translateY(0);
+    }
 }
 
 .footer-section ul {
@@ -983,13 +1014,15 @@ footer {
 }
 
 .footer-section ul li a {
-  color: #ccc;
+  color: white;
+    text-shadow: 0 0 15px rgba(0, 255, 200, 0.5);
+    z-index: 1;
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
 .footer-section ul li a:hover {
-  color: #00ffe7;
+  color:  rgba(0, 255, 200, 0.5);
 }
 
 .footer-section .social-icons {
@@ -1017,6 +1050,10 @@ footer {
   color: #777;
 }
 
+.contact a{
+text-decoration: none;
+color: white;
+}
 
 /* ================= RESPONSIVE ================= */
 @media (max-width: 768px) {
