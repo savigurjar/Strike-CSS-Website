@@ -22,7 +22,7 @@ body {
 /* ================= HEADER ================= */
 header {
   background: linear-gradient(to right, #1a1a1a, #0d0d0d);
-  padding: 40px 20px;
+  padding: 10px 20px;
   text-align: center;
   border-bottom: 3px solid #00bcd4;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
@@ -34,7 +34,7 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 15px;
+  gap:5px;
   flex-wrap: wrap;
   position: relative;
 }
@@ -51,7 +51,6 @@ header {
       rgba(0, 255, 255, 0.05),
       transparent,
       rgba(0, 255, 200, 0.1));
-      
   animation: spin 5s linear infinite;
   z-index: 0;
 }
@@ -67,8 +66,8 @@ header {
 }
 
 .logo {
-  width: 80px;
-  height: 80px;
+  width: 50px;
+  height: 50px;
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid #000000;
@@ -78,22 +77,15 @@ header h1 {
   color: #a8adad;
   font-size: 2.8rem;
   font-weight: 700;
-  letter-spacing: 1px;
   text-transform: uppercase;
   margin: 0;
-  transition: color 0.3s ease, text-shadow 0.3s ease, transform 0.3s ease;
-}
-
-header h1:hover {
-  color: white;
-  transform: scale(1.03);
+ 
 }
 
 header p {
   color: #b5b5b5;
   font-size: 1.1rem;
   font-weight: 400;
-  letter-spacing: 0.5px;
   margin-top: 12px;
 }
 
@@ -103,7 +95,7 @@ nav {
   justify-content: center;
   align-items: center;
   gap: 2.5rem;
-  padding: 15px 30px;
+  padding: 6px 30px;
   background: radial-gradient(circle, #020024 0%, #090979 35%, #00d4ff 100%);
 
   position: sticky;
@@ -607,14 +599,29 @@ color: white;
 }
 
 @media (max-width: 768px) {
+  .header-top{
+    gap:2px;
+    line-height: 0.9;
+  }
+  .header-top h1{
+    font-size:2rem;
+  }
+   header p{
+    font-size: 0.9rem;
+   }
+
   nav {
+    display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 0;
   }
+.hero h2{
+  margin-top:20px;
+  font-size: 2rem;
+}
 
-  .hero h2 {
-    font-size: 2rem;
-  }
+
   .hero p{
     max-width: fit-content;
   }
@@ -624,42 +631,8 @@ color: white;
      align-items: center;
     gap: 10px;
   }
-  .mentor{
-    width: 100%;
-    height:100vh ;
-  }
-  .mentor .front{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-  }
-  .details{
-  margin-left: 35px ;
-  padding: 10px 10px;
-  text-align: center;
-  }
-  .details p{
-     padding: 0px 10px;
-      text-align: center;
-  }
- .details ul{
-  margin-left: 15px;
- }
- .info {
- display: flex;
- flex-direction: column;
- }
- .front .adimg{
-  margin-top: 250px;
-  background-color: white;
- }
- .front .ab{
-overflow: hidden;
- }
- #men{
-  height: 155vh;
-}
+  
+ 
 
 }
 

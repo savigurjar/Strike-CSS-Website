@@ -56,6 +56,10 @@ CoderArmyStrike/
 ├── index.html
 ├── STYLE/
 │   └── style.css
+│   ├── course.css
+│   ├── mentor.css
+│   ├── premium.css
+│   ├── contact.css
 ├── HTML/
 │   ├── course.html
 │   ├── mentor.html
@@ -81,7 +85,7 @@ CoderArmyStrike/
 
 ```bash
 git clone https://github.com/savigurjar/Strike-CSS-Website
-cd CoderArmyStrike
+cd Strike-website
 ```
 
 2. **Open `index.html`** in your browser
@@ -121,8 +125,9 @@ cd CoderArmyStrike
 
 ## 🧠 Core Philosophy
 
-> “You’ll start hating those who made it, not because they wronged you but because they did what you never had the balls to do.”
-> This project embodies discipline, consistency, and relentless learning — turning coders into creators.
+“You won’t hate those who made it because they wronged you — you’ll hate them because they did what you never had the courage to do.”
+
+This project embodies discipline, consistency, and relentless learning — transforming coders into creators.
 
 ---
 
